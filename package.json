@@ -1,0 +1,26 @@
+{
+  "name": "auto_test-clients-segments",
+  "version": "1.0.0",
+  "private": true,
+  "description": "АТ UI: пункт чек-листа «Группы товаров честного знака» (проект «Фильтры в выборках», CRM Выборки)",
+  "scripts": {
+    "test": "playwright test --workers=1 --retries=0",
+    "test:headed": "playwright test --headed --workers=1 --retries=0",
+    "test:groups-chz": "playwright test tests/01-groups-chz.spec.ts --workers=1 --retries=0",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "qa",
+    "saby",
+    "crm",
+    "selections"
+  ],
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "1.62.1",
+    "@types/node": "^26.3.0",
+    "typescript": "^5.9.2"
+  }
+}
